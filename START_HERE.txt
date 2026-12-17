@@ -1,0 +1,27 @@
+SLAIVX HUB — START HERE
+
+1. Extract this ZIP fully.
+2. On Windows 11, install Python 3.11 or 3.12.
+3. Double-click run_windows.bat.
+4. Open http://127.0.0.1:5000.
+5. On first launch, look in the console for the generated administrator password (unless you set ADMIN_PASSWORD in .env). Admin email: admin@slaivx.ug.
+6. Change the admin password from Account → Change password.
+7. Replace the sample catalogue with real products.
+
+WHAT IS INCLUDED
+- Website frontend + Flask backend
+- PWA manifest and service worker
+- Android Studio source project (APK build guide included)
+- Windows desktop source project (EXE build guide included)
+- Four illustrated PowerPoint guides and matching PDFs
+- Hosting guide for Wi-Fi and public internet access
+
+IMPORTANT
+- The PWA installs from the live HTTPS website; it is not a separate APK.
+- APK and EXE are build projects, not precompiled binaries.
+- The Android URL is a placeholder until you deploy your website and choose a domain.
+- Checkout is Cash on Delivery only. No MTN MoMo/Airtel/card payment is connected.
+- Do not put the app on the public internet until you complete docs/PRODUCTION_CHECKLIST.md.
+- A large storage drive alone is not a server. Read docs/HOSTING_GUIDE.md.
+
+Read README.md first, then docs/SOURCE_AUDIT.md and docs/PRODUCTION_CHECKLIST.md.
