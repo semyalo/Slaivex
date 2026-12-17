@@ -1,0 +1,25 @@
+services:
+  - type: web
+    name: slaivx-hub
+    runtime: python
+    plan: starter
+    buildCommand: pip install -r requirements-server.txt
+    startCommand: gunicorn --workers 1 --bind 0.0.0.0:$PORT app:app
+    healthCheckPath: /health
+    disk:
+      name: slaivx-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      - key: DATABASE_PATH
+        value: /var/data/slaivx.db
+      - key: UPLOAD_PATH
+        value: /var/data/uploads
+      - key: INSTANCE_PATH
+        value: /var/data/instance
